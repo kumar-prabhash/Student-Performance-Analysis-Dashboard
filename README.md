@@ -30,24 +30,26 @@ The dashboard helps analyze student scores and understand academic performance t
 ## Project Objective
 The main objective of this project is to transform student data into meaningful insights using data analysis and visualization.
 
+## Dashboard Preview
+
+![Student Performance Dashboard](dashboard-preview.png)
+
+## Insights
+
+![Student Performance Key Insights](key-insights.png)
+
+## Recommendations
+
+![Student Performance Recommendations](recommendations.png)
+
+## Conclusion
+
+![Student Performance Conclusion](conclusion.png)
+
+
 ## Author
 Prabhash Kumar
 
 GitHub: https://github.com/kumar-prabhash
 
 LinkedIn: https://www.linkedin.com/in/prabhashkumar-/
-## Dashboard Preview
-
-![Student Performance Dashboard](Screenshot%20(44).png)
-
-## Insights
-
-![Performance Insights](Screenshot%20(45).png)
-
-## Recommendations
-
-![Recommendations](Screenshot%20(46).png)
-
-## Conclusion
-
-![Project Conclusion](Screenshot%20(47).png)
