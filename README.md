@@ -1,6 +1,5 @@
 # Student-Performance-Analysis-Dashboard
 Interactive Student Performance Analysis Dashboard using Power BI, DAX , Power Query and Data Visualization.
-# Student Performance Analysis Dashboard
 
 ## Project Overview
 This project presents an interactive Student Performance Analysis Dashboard developed using Microsoft Power BI.
